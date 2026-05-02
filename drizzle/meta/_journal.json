@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1777597874515,
+      "tag": "0000_fixed_venom",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777615126805,
+      "tag": "0001_magical_rachel_grey",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1777622671895,
+      "tag": "0002_flimsy_sugar_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1777624929339,
+      "tag": "0003_equal_quicksilver",
+      "breakpoints": true
+    }
+  ]
+}

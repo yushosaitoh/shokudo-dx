@@ -1,0 +1,1 @@
+ALTER TABLE `subscriptions` MODIFY COLUMN `monthlyInvoiceLimit` int DEFAULT 30;

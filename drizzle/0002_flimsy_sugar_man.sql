@@ -1,0 +1,1 @@
+ALTER TABLE `subscriptions` MODIFY COLUMN `planId` enum('light','standard','premium','enterprise') NOT NULL DEFAULT 'light';
